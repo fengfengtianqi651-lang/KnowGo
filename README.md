@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/cover.svg" width="100%" alt="KonwGo · 知行旅行助手">
+  <img src="docs/cover.svg" width="100%" alt="KnowGo · 知行旅行助手">
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 > 下个月从北京出发，两个人去西安和洛阳玩五天，预算 6000 元。想看兵马俑和龙门石窟，优先坐高铁，最后一天晚上回北京。
 
-| 规划环节 | 在 KonwGo 里可以做什么 |
+| 规划环节 | 在 KnowGo 里可以做什么 |
 | :--- | :--- |
 | 确认需求 | 补充具体日期、出行人数和预算，继续沿用会话里的偏好 |
 | 安排交通 | 按北京 → 西安 → 洛阳 → 北京逐段选择车次，也可以查询航班或自驾路线 |
@@ -38,8 +38,8 @@
 使用 Node.js 20.9+ 和 npm，在终端运行
 
 ```bash
-git clone https://github.com/fengfengtianqi651-lang/KonwGo.git
-cd KonwGo/app/knowgo_travel_agent_web
+git clone https://github.com/fengfengtianqi651-lang/KnowGo.git
+cd KnowGo/app/knowgo_travel_agent_web
 npm ci
 npm run dev
 ```
@@ -59,7 +59,7 @@ cp .env.example .env
 openssl rand -hex 32
 ```
 
-将最后一条命令的输出填入 `.env` 的 `JWT_SECRET_KEY`。先在 PostgreSQL 创建数据库（模板使用 `konwgo`），再按 [配置模板](.env.example) 填写连接信息和服务密钥。
+将最后一条命令的输出填入 `.env` 的 `JWT_SECRET_KEY`。先在 PostgreSQL 创建数据库（模板使用 `knowgo`），再按 [配置模板](.env.example) 填写连接信息和服务密钥。
 
 | 配置 | 用途 |
 | --- | --- |
