@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local credentials and generated files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+logs/
+.deepeval/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+node_modules/
+.next/
+data/vectorstore/
+evaluation/*_report.json
+/image/*
+/interview_docs/
+/*.docx
+/*.zip
+/app/models/Untitled
+/package-lock.json

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-labelledby="title">
+<title id="title">KonwGo · 知行旅行助手</title>
+<defs>
+ <linearGradient id="sky" x2="1" y2=".35"><stop stop-color="#092935"/><stop offset="1" stop-color="#17615e"/></linearGradient>
+ <clipPath id="frame"><rect width="1120" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1120" height="300" fill="url(#sky)"/>
+<g fill="none" stroke="#c8f8d9" opacity=".16">
+ <circle cx="860" cy="150" r="120"/><circle cx="860" cy="150" r="160"/><circle cx="860" cy="150" r="200"/><circle cx="860" cy="150" r="240"/>
+</g>
+<circle cx="860" cy="150" r="88" fill="#ffca81"/>
+<path fill="#60b9a6" d="M500 300 711 121 762 158 831 98 943 202 1050 94 1150 170V300"/>
+<path fill="#e2f5e6" d="m785 138 46-40 52 48-43-20-13 11-10-7z"/>
+<path fill="#277e78" d="M360 300 631 162 761 238 922 149 985 201 1120 128V300"/>
+<path fill="#0b4149" d="M400 300Q633 171 785 242T1120 165V300"/>
+<path d="M469 255C480 132 691 290 665 129S479 166 675 95Q727 76 774 48" stroke="#fff4cc" stroke-width="3" stroke-dasharray="6 9" fill="none" stroke-linecap="round"/>
+<circle cx="469" cy="255" r="8" fill="#ffca81" stroke="white" stroke-width="3"/>
+<path transform="translate(784 43) rotate(-31)" fill="#fff4cc" d="M-29-3-36-14H-30L-19-5H-6L-19-34H-10L10-5H31Q45 0 31 5H10L-10 34H-19L-6 5H-19L-30 14H-36L-29 3Z"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="66" y="71" font-size="16" letter-spacing="5" font-weight="bold" fill="#8ee6cf">AI TRAVEL PLANNER</text>
+<text x="60" y="175" font-size="102" font-weight="bold" letter-spacing="-5" fill="#f6f7e9">Konw<tspan fill="#ffca81">Go</tspan></text>
+<text x="67" y="235" font-size="29" letter-spacing="8" fill="#e0f7ed" font-family="PingFang SC, Microsoft YaHei, sans-serif">知行旅行助手</text>
+</g></g></svg>
